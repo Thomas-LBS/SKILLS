@@ -2,7 +2,7 @@
 
 A curated library of Claude skills by Thomas Lebas, UX/UI designer. Each skill packages a tested method into ready-to-import instructions for Claude.
 
-[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-thomaslbs-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/thomaslbs) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Thomas%20Lebas-0A66C2)](https://www.linkedin.com/in/thomas-lebas26/)
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/thomaslbs) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-lebas26/)
 
 ⭐ If you find these skills useful, please star the repo!
 
@@ -10,7 +10,7 @@ A curated library of Claude skills by Thomas Lebas, UX/UI designer. Each skill p
 
 | Skill | What it does | Download |
 |---|---|---|
-| [personal-branding-coach](personal-branding-coach/SKILL.md) | Coaches you step by step to build an authentic, distinctive personal brand: goals, proof, values, audiences, positioning, story, visual identity, a matching kit for LinkedIn, CV, portfolio, Medium and email, and a 90-day plan. Includes independent AI audit prompts at each step. | [ZIP](personal-branding-coach/personal-branding-coach.zip) |
+| [personal-branding-coach](personal-branding-coach/SKILL.md) | Coaches you step by step to build an authentic, distinctive personal brand: goals, proof, values, audiences, positioning, story, visual identity, a matching kit for LinkedIn, CV, portfolio, Medium and email, and a 90-day plan to test and improve your brand if you want. Includes independent AI audit prompts at each major step. | [ZIP](personal-branding-coach/personal-branding-coach.zip) |
 
 ## How to install a skill
 
@@ -18,6 +18,8 @@ A curated library of Claude skills by Thomas Lebas, UX/UI designer. Each skill p
 2. In Claude, go to **Customize > Skills**.
 3. Add a skill, choose the upload option and select the ZIP.
 4. Turn the skill on, then just ask Claude, for example: *"Help me build my personal brand."*
+
+Not using Claude? Extract the `SKILL.md` file from the ZIP and add it to a chat in any AI tool.
 
 ## License
 
