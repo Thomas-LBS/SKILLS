@@ -1,2 +1,35 @@
 # SKILLS
-A curated library of Claude skills by Thomas Lebas. Each skill packages a tested method (personal branding coaching, UX workflows and more) into ready-to-import instructions for Claude. Download, install, and adapt freely.
+
+A curated library of Claude skills by Thomas Lebas, UX/UI designer. Each skill packages a tested method into ready-to-import instructions for Claude.
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-thomaslbs-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/thomaslbs) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Thomas%20Lebas-0A66C2)](https://www.linkedin.com/in/thomas-lebas26/)
+
+⭐ If you find these skills useful, please star the repo!
+
+## Skills
+
+| Skill | What it does | Download |
+|---|---|---|
+| [personal-branding-coach](personal-branding-coach/SKILL.md) | Coaches you step by step to build an authentic, distinctive personal brand: goals, proof, values, audiences, positioning, story, visual identity, a matching kit for LinkedIn, CV, portfolio, Medium and email, and a 90-day plan. Includes independent AI audit prompts at each step. | [ZIP](personal-branding-coach/personal-branding-coach.zip) |
+
+## How to install a skill
+
+1. Download the skill's ZIP file.
+2. In Claude, go to **Customize > Skills**.
+3. Add a skill, choose the upload option and select the ZIP.
+4. Turn the skill on, then just ask Claude, for example: *"Help me build my personal brand."*
+
+## License
+
+All skills are licensed under [CC BY-NC 4.0](LICENSE.md).
+
+- **Personal use is free**, with credit to Thomas Lebas.
+- **Commercial use requires a paid license** (reselling, paid courses or coaching, use inside a company). Contact me on [LinkedIn](https://www.linkedin.com/in/thomas-lebas26/).
+
+## Enjoying these skills? Here's how you can help
+
+- ⭐ **Star this repo.** It takes one click, helps other people find these skills, and tells me which ones are worth building next.
+- ☕ **[Buy me a coffee](https://buymeacoffee.com/thomaslbs).** If a skill saved you time or helped you land an interview, a coffee keeps the next one coming.
+- 💬 **Share your feedback.** Tell me what worked, what didn't and which skill you'd like to see. [Open an issue](https://github.com/Thomas-LBS/SKILLS/issues) or message me on [LinkedIn](https://www.linkedin.com/in/thomas-lebas26/).
+
+Thank you! 🙏
