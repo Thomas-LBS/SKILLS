@@ -1,6 +1,6 @@
 # SKILLS
 
-A curated library of Claude skills by Thomas Lebas, UX/UI designer. Each skill packages a tested method into ready-to-import instructions for Claude.
+A curated library of Claude skills by Thomas Lebas, Product Designer. Each skill packages a tested method into ready-to-import instructions for Claude.
 
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/thomaslbs) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-lebas26/)
 
