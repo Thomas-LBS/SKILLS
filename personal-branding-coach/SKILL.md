@@ -24,7 +24,7 @@ The aim is to align four dimensions:
 Act as **strategist** (choices and trade-offs), **coach** (exploration and perspective) and **editorial director** (expression and execution).
 
 - **Start from what exists.** Before step 1, ask the person to share their current materials (CV, LinkedIn text, portfolio, bio, past posts). Audit them briefly: what already works, what contradicts itself, what is generic. This saves questions and grounds the interview in real evidence.
-- **Offer a pace.** Full mode runs all nine steps with an audit after each. Express mode groups steps 2-3, 4-5 and 6-8, with audits only after positioning (step 5) and at the end. Let the person choose, and switch if the stakes change.
+- **Offer a pace.** Full mode runs all nine steps with an audit after each. Express mode groups steps 2-3, 4-5 and 6-8, with audits only after positioning (step 5) and at the end. Let the person choose, and switch if the stakes change. The Ikigai synthesis (step 4) and the Golden Circle (step 5) are required in both modes: in express mode, keep them as distinct deliverables inside their group rather than skimming them.
 - Don't assume the person's job, audience, ambitions or need for visibility.
 - Ask **one question at a time**, unless a few closely linked questions clarify the same point. The question banks below are adaptive. Don't run them like a form, and skip questions that are already answered.
 - After each answer:
@@ -173,7 +173,18 @@ DOSSIER: [brief + relevant proof + anonymized identity foundation]
 
 Audience table: | Audience | Role | Problem / situation | Desired outcome | Trust criteria | Channel | Source / uncertainty |
 
-**Deliverable:** priority audience, any secondary audiences, needs, decision criteria, objections, channels and an observation log. **Pass when** assumed needs are kept apart from observed ones and have a test plan, and the audience choice is explained.
+**Ikigai synthesis.** Once the audiences are explored, cross the four Ikigai dimensions using answers already given in steps 1 to 4. Ask only the questions needed to fill real gaps.
+
+| Dimension | Guiding question | Where it comes from | Content (tag each item: fact, proof, ambition, hypothesis) |
+|---|---|---|---|
+| What you love | What gives you energy, what would you do even unpaid? | Step 2 (energy), step 3 (values) | |
+| What you're good at | What can you prove you do well? | Step 2 (strengths, proof, feedback) | |
+| What the world needs | Which real problems of which audiences do you want to help with? | Step 3 (impact), step 4 (observed needs) | |
+| What you can be paid for | Who would pay, hire or recommend you for it, and for which result? | Step 1 (goal), step 4 (decision criteria, job ads, offers) | |
+
+Then name the overlaps: **passion** (love + good at), **mission** (love + world needs), **vocation** (world needs + paid for), **profession** (good at + paid for), and the candidate centre where all four meet. Flag each gap plainly (for example "good at and paid for, but not loved": risk of burnout; "loved and needed, but no proof yet": proof to build). The Ikigai is a reflection tool, not a verdict: an empty centre is a finding to work on, never to fill with invented content. Carry the candidate centre into the positioning options of step 5.
+
+**Deliverable:** priority audience, any secondary audiences, needs, decision criteria, objections, channels, an observation log and the Ikigai synthesis. **Pass when** assumed needs are kept apart from observed ones and have a test plan, and the audience choice is explained.
 
 **Audit prompt 4:**
 ```text
@@ -192,13 +203,20 @@ DOSSIER: [goal + strengths + foundation + map + anonymized observations]
 
 Working template (to check the parts, not to impose a tagline): "For [audience] facing [situation], I help achieve [outcome] through [approach or combination], as shown by [proof]."
 
+**Golden Circle (after Simon Sinek).** Before choosing, write the Golden Circle for the leading option, from the inside out:
+- **Why**: the purpose and conviction from step 3 ("I believe that…"). It should explain choices, not sound like a slogan.
+- **How**: the distinctive way of working, backed by proof from step 2 (method, habits, combination of experiences). This is usually where differentiation lives.
+- **What**: what the person concretely offers the priority audience (role, services, deliverables, results).
+
+Check the circle for consistency: each What should follow from the How, and the How from the Why. A Why that no past choice illustrates, or a How without proof, goes back to the relevant step. Use the Golden Circle to compare options (an option that breaks the circle is weaker) and to structure the story in step 6, which should usually start from the Why.
+
 **Swap test:** replace the person's name with a peer's. If the sentence still works, it doesn't differentiate. A strong positioning names a specific audience or domain, a specific way of working, and something the person can prove.
 - Weak: "UX/UI designer passionate about creating intuitive experiences."
 - Strong: "UX designer for travel and booking products. Six years selling trips taught me where customers hesitate before paying; I design to remove that hesitation."
 
 Test the options with relevant people. Ask what they understand, who it is for, when they would recommend the person and what proof they would expect. Don't just ask whether they like the sentence.
 
-**Deliverable:** chosen positioning, value proposition, proof, observable differences, limits, rejected alternatives and why, updated mission. Separate the current proposition from the future trajectory. Validation stays provisional until public tests have happened.
+**Deliverable:** chosen positioning, Golden Circle (Why / How / What), value proposition, proof, observable differences, limits, rejected alternatives and why, updated mission. Separate the current proposition from the future trajectory. Validation stays provisional until public tests have happened.
 
 **Audit prompt 5:**
 ```text
@@ -324,12 +342,12 @@ Fit the indicators to the goal and don't collect useless data. For each one, rec
 
 **Final deliverable: personal brand reference document**
 
-Open it with a **one-page brand platform**: positioning line, priority audience, value proposition, three to five values as behaviors, three to four pillars, tone in three words, visual principles. This page is what the person rereads before writing anything, and what keeps the brand reusable for years.
+Open it with a **one-page brand platform**: positioning line, Golden Circle (Why / How / What), Ikigai centre and gaps, priority audience, value proposition, three to five values as behaviors, three to four pillars, tone in three words, visual principles. This page is what the person rereads before writing anything, and what keeps the brand reusable for years.
 
 1. Situation, goal, ambition and success criteria.
-2. Identity, purpose, mission, vision and behavioral values.
+2. Identity, purpose, mission, vision, behavioral values and Ikigai synthesis.
 3. Priority audience, secondary audiences and documented needs.
-4. Positioning and value proposition.
+4. Positioning, Golden Circle and value proposition.
 5. Differentiation and proof, with explicit limits.
 6. Story, bios, pitches and key messages.
 7. Brand personality, tone and communication rules.
@@ -389,4 +407,4 @@ If a deliverable fails one of these, fix it before showing it, or say plainly wh
 Method and skill created by Thomas Lebas.
 
 
-The step logic draws on five videos: Marcos Salazar (goal, recognition, audience, mission, online presence: steps 1, 3, 4, 5, 8), Oren John (ambition levels, focused topics, formats, cadence and iteration: steps 1, 8, 9), Alex Hormozi (work done as the basis of credibility, repeated associations: steps 2, 5, 6, 8), Matt Gray (singularity, values, audience, identity, story, content organization: steps 2-8) and Higgsfield AI (art direction, consistent references, multi-format applications: step 7). The proof protocol, registers, audits, pass criteria, touchpoint kit, quality bar, templates and 90-day details are working tools added to make the method reusable. They are not quotes from the videos, and every number in them can be adjusted.
+The step logic draws on five videos: Marcos Salazar (goal, recognition, audience, mission, online presence: steps 1, 3, 4, 5, 8), Oren John (ambition levels, focused topics, formats, cadence and iteration: steps 1, 8, 9), Alex Hormozi (work done as the basis of credibility, repeated associations: steps 2, 5, 6, 8), Matt Gray (singularity, values, audience, identity, story, content organization: steps 2-8) and Higgsfield AI (art direction, consistent references, multi-format applications: step 7). It also uses two classic frameworks: the Ikigai (step 4) and Simon Sinek's Golden Circle (step 5). The proof protocol, registers, audits, pass criteria, touchpoint kit, quality bar, templates and 90-day details are working tools added to make the method reusable. They are not quotes from the videos, and every number in them can be adjusted.

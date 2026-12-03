@@ -10,7 +10,7 @@ A curated library of Claude skills by Thomas Lebas, Product Designer. Each skill
 
 | Skill | What it does | Download |
 |---|---|---|
-| [personal-branding-coach](personal-branding-coach/SKILL.md) | Coaches you step by step to build an authentic, distinctive personal brand: goals, proof, values, audiences, positioning, story, visual identity, a matching kit for LinkedIn, CV, portfolio, Medium and email, and a 90-day plan to test and improve your brand if you want. Includes independent AI audit prompts at each major step. | [ZIP](personal-branding-coach/personal-branding-coach.zip) |
+| [personal-branding-coach](personal-branding-coach/SKILL.md) | Coaches you step by step to build an authentic, distinctive personal brand: goals, proof, values, audiences, Ikigai, positioning with a Golden Circle, story, visual identity, a matching kit for LinkedIn, CV, portfolio, Medium and email, and a 90-day plan to test and improve your brand if you want. Includes independent AI audit prompts at each major step. | [ZIP](personal-branding-coach/personal-branding-coach.zip) |
 
 ## How to install a skill
 
