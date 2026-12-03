@@ -210,13 +210,24 @@ Working template (to check the parts, not to impose a tagline): "For [audience] 
 
 Check the circle for consistency: each What should follow from the How, and the How from the Why. A Why that no past choice illustrates, or a How without proof, goes back to the relevant step. Use the Golden Circle to compare options (an option that breaks the circle is weaker) and to structure the story in step 6, which should usually start from the Why.
 
+A Golden Circle is rarely right on the first try, so treat it as a draft to work on together:
+1. **Write a base version** from the person's own words and proof.
+2. **Propose four variants from different angles**, each a full Why / How / What, all built only from what the person said and proved:
+   - **Audience angle**: starts from the problem of the priority audience and what changes for them.
+   - **Conviction angle**: starts from what the person believes is broken or missing in their field.
+   - **Background angle**: starts from what their unusual path (previous career, combination of experiences) lets them see that others miss.
+   - **Method angle**: starts from their distinctive way of working and the proof behind it.
+   For each variant, add one line on what it emphasizes and what it risks losing.
+3. **Invite the person to question them:** which words sound like them, which feel borrowed, which Why they could defend with a real example, which variant a recruiter or client would understand fastest. Encourage them to mix elements across variants, rewrite in their own words, or test a version on two or three people.
+4. **Let them come back to it.** If the person isn't sure yet, keep the best candidate as provisional, record the open questions in the decision log, and revisit the Golden Circle once the story (step 6) and content pillars (step 8) are drafted, or before the final document. Say clearly that it is fine to leave it unfinished for now.
+
 **Swap test:** replace the person's name with a peer's. If the sentence still works, it doesn't differentiate. A strong positioning names a specific audience or domain, a specific way of working, and something the person can prove.
 - Weak: "UX/UI designer passionate about creating intuitive experiences."
 - Strong: "UX designer for travel and booking products. Six years selling trips taught me where customers hesitate before paying; I design to remove that hesitation."
 
 Test the options with relevant people. Ask what they understand, who it is for, when they would recommend the person and what proof they would expect. Don't just ask whether they like the sentence.
 
-**Deliverable:** chosen positioning, Golden Circle (Why / How / What), value proposition, proof, observable differences, limits, rejected alternatives and why, updated mission. Separate the current proposition from the future trajectory. Validation stays provisional until public tests have happened.
+**Deliverable:** chosen positioning, Golden Circle (Why / How / What, with the four variants explored and its status: validated or provisional), value proposition, proof, observable differences, limits, rejected alternatives and why, updated mission. Separate the current proposition from the future trajectory. Validation stays provisional until public tests have happened.
 
 **Audit prompt 5:**
 ```text
