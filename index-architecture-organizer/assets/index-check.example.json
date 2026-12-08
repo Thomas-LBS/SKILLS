@@ -1,0 +1,17 @@
+{
+  "root_index_names": ["README.md"],
+  "folder_index_names": ["README.md", "_index.md"],
+  "indexed_extensions": [".md", ".pdf"],
+  "ignore": [".git/**", ".github/**", "node_modules/**", "src/**"],
+  "max_navigation_depth": 3,
+  "min_description_words": 4,
+  "archive_dirs": ["archive"],
+  "unique_ids": [
+    {"pattern": "<a id=\"(doc-[0-9-]+)\"", "scope": "repo"}
+  ],
+  "naming_convention": "kebab-case",
+  "allow_version_suffix": false,
+  "naming_rules": [
+    {"glob": "docs/**", "pattern": "^[a-z0-9-]+\\.md$", "message": "lowercase letters, digits and hyphens only"}
+  ]
+}

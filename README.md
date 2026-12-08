@@ -11,6 +11,7 @@ A curated library of Claude skills by Thomas Lebas, Product Designer. Each skill
 | Skill | What it does | Download |
 |---|---|---|
 | [personal-branding-coach](personal-branding-coach/SKILL.md) | Coaches you step by step to build an authentic, distinctive personal brand: goals, proof, values, audiences, Ikigai, positioning with a Golden Circle, story, visual identity, a matching kit for LinkedIn, CV, portfolio, Medium and email, and a 90-day plan to test and improve your brand if you want. Includes independent AI audit prompts at each major step. | [ZIP](personal-branding-coach/personal-branding-coach.zip) |
+| [index-architecture-organizer](index-architecture-organizer/SKILL.md) | Organizes any project (GitHub repo, docs, knowledge base, Obsidian vault, prompt library) as a tree of nested indexes, so people and AIs find what they need from one root index without reading everything. Three modes: create the structure of a new project, restructure an existing one, or audit and fix it. Every change is proposed first and applied only after your approval. Includes scripts to check the structure, create a project, generate missing indexes and move files without breaking links. | [ZIP](index-architecture-organizer/index-architecture-organizer.zip) |
 
 ## How to install a skill
 
@@ -20,6 +21,8 @@ A curated library of Claude skills by Thomas Lebas, Product Designer. Each skill
 4. Turn the skill on, then just ask Claude, for example: *"Help me build my personal brand."*
 
 Not using Claude? Extract the `SKILL.md` file from the ZIP and add it to a chat in any AI tool.
+
+Some skills include scripts (index-architecture-organizer, for example). They need Python 3.8 or later, with nothing else to install. Without Python, the skill still works, but without the automatic checks.
 
 ## License
 
