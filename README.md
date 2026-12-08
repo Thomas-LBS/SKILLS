@@ -31,6 +31,15 @@ All skills are licensed under [CC BY-NC 4.0](LICENSE.md).
 - **Personal use is free**, with credit to Thomas Lebas.
 - **Commercial use requires a paid license** (reselling, paid courses or coaching, use inside a company). Contact me on [LinkedIn](https://www.linkedin.com/in/thomas-lebas26/).
 
+## Conventions for adding a skill
+
+1. **Folder**: one folder per skill, named like the skill (lowercase letters, digits and hyphens), e.g. `index-architecture-organizer/`.
+2. **Contents**: `SKILL.md` with its name, description and a header line "Created by Thomas Lebas · version X.Y · date"; any `references/`, `scripts/` or `assets/` it links to; and `<skill-name>.zip`, the package to import into Claude.
+3. **Version**: the version lives in the `SKILL.md` header and the ZIP is rebuilt at each release; file and folder names never change.
+4. **README**: one row in the Skills table, with a link to `SKILL.md`, a description that says what the skill does and for whom, and a link to the ZIP.
+5. **License**: every skill is published under CC BY-NC 4.0 and credits Thomas Lebas.
+6. **Check**: `python3 index-architecture-organizer/scripts/check_index.py` reports 0 errors before merging.
+
 ## Enjoying these skills? Here's how you can help
 
 - ⭐ **Star this repo.** It takes one click, helps other people find these skills, and tells me which ones are worth building next.
