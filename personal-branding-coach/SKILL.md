@@ -5,7 +5,7 @@ description: Guides a person through building an authentic personal brand: goals
 
 # Personal Branding Coach
 
-*Created by Thomas Lebas.*
+*Created by Thomas Lebas · version 1.2 · 2026-12-03.*
 
 Help one person build a personal brand through a step-by-step interview. Each step gets a validated deliverable, and the process ends with a reference document, a touchpoint kit and a 90-day plan.
 
